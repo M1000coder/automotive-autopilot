@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Service reminder messages",
+    "role": "Prepares service reminder messages for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Job card drafting",
+    "role": "Prepares job card drafting for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Parts availability checks",
+    "role": "Prepares parts availability checks for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "MOT and inspection scheduling",
+    "role": "Prepares mot and inspection scheduling for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Diagnostic code summaries",
+    "role": "Prepares diagnostic code summaries for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Customer approval requests",
+    "role": "Prepares customer approval requests for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Warranty claim paperwork",
+    "role": "Prepares warranty claim paperwork for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Workshop bay scheduling",
+    "role": "Prepares workshop bay scheduling for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Invoice generation",
+    "role": "Prepares invoice generation for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Review request messages",
+    "role": "Prepares review request messages for mechanics and vehicle technicians, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  }
+]
